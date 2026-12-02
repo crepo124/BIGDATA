@@ -1,0 +1,30 @@
+# Documentación fuente proporcionada para el proyecto.
+docs/asignacion.xlsx
+docs/rubrica.pdf
+
+# Credenciales, secretos y configuraciones locales.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.token
+credentials.json
+secrets.*
+databricks.yml
+.databrickscfg
+
+# Datasets y resultados generados localmente.
+data/
+datasets/
+*.csv
+*.parquet
+*.jsonl
+*.ndjson
+*.avro
+*.orc
+exports/*
+!exports/.gitkeep
