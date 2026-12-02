@@ -1,0 +1,313 @@
+borough,descriptor,traffic_signal_complaints
+BROOKLYN,Pedestrian Signal,2074
+BROOKLYN,LED Lense,166
+QUEENS,Dead End Signal,11
+STATEN ISLAND,Veh Signal Head,54
+BROOKLYN,Controller Cabinet,171
+BROOKLYN,Vehicle Signal,428
+STATEN ISLAND,BBS Failure,4
+QUEENS,Junction Box,42
+MANHATTAN,Controller Cabinet,45
+MANHATTAN,Wireless,44
+BRONX,Base Door,187
+BROOKLYN,Junction Box,29
+BRONX,Controller Cabinet,14
+STATEN ISLAND,Time Switch,16
+QUEENS,Sway Bar,20
+BRONX,Condulet Cover,2
+MANHATTAN,Flashing Hazard,1
+BRONX,In Post Base,3
+STATEN ISLAND,Wireless,14
+BROOKLYN,Coax Cable,1
+STATEN ISLAND,Mast Arm,1
+MANHATTAN,Controller Flasher,1
+STATEN ISLAND,Weather Head,1
+QUEENS,Coax Cable,1
+STATEN ISLAND,In Post Base,1
+QUEENS,Veh Signal Lamp,1245
+BROOKLYN,Ped Multiple Lamps,239
+MANHATTAN,Ped Multiple Lamps,187
+MANHATTAN,Underground,271
+MANHATTAN,Ver Mesage Sign RTPI,67
+MANHATTAN,Ped Flasher,30
+STATEN ISLAND,LED Pedestrian Unit,48
+QUEENS,Foundation,10
+BROOKLYN,Sidewalk Pull Box Co,1
+UNKNOWN,Support Bracket,3
+MANHATTAN,In Conduit,3
+BROOKLYN,Blank Out Matrix Sgn,6
+MANHATTAN,Conduit,6
+STATEN ISLAND,Bike Signal,49
+UNKNOWN,Vehicle Signal,6
+BRONX,On Structure,3
+BROOKLYN,Controller,9268
+STATEN ISLAND,LED Lense,41
+BROOKLYN,Veh Signal Lens,36
+UNKNOWN,Veh Signal Head,5
+QUEENS,Warning Signal,10
+STATEN ISLAND,Base Door,14
+BRONX,Ped Visor,10
+UNKNOWN,Underground,1
+STATEN ISLAND,Sway Bar,1
+STATEN ISLAND,Warning Signal,1
+MANHATTAN,Traffic Camera,3
+QUEENS,CMU Communication,1
+BRONX,Push Button,2
+BROOKLYN,Time Switch,153
+QUEENS,Time Switch,91
+BROOKLYN,Veh Sgnl Mult Lamps,334
+BROOKLYN,Ped Flasher,102
+MANHATTAN,Vehicle Signal,212
+QUEENS,Base Door,109
+BRONX,LED Pedestrian Unit,154
+BRONX,Wireless,36
+BROOKLYN,Veh Signal Visor,88
+QUEENS,Underground,26
+QUEENS,Veh Signal Sec Door,40
+STATEN ISLAND,Conduit,11
+BROOKLYN,Conduit,8
+BRONX,Ped Multiple Lamps,23
+BROOKLYN,Temporary,3
+STATEN ISLAND,Warning Signal Lamp,1
+BROOKLYN,Sway Bar,3
+UNKNOWN,Bike Signal,6
+UNKNOWN,Door,1
+QUEENS,Det-Sens Cabinet,2
+QUEENS,Turn Signal,1
+BROOKLYN,Wireless Antenna,1
+QUEENS,Pedestrian Sign,1
+MANHATTAN,Veh Sgnl Mult Lamps,88
+MANHATTAN,Cable,183
+QUEENS,Post,360
+QUEENS,Street Light Feed,56
+BROOKLYN,Wireless,315
+MANHATTAN,BBS Failure,2
+STATEN ISLAND,Veh Signal Lens,2
+STATEN ISLAND,Door Lock,7
+MANHATTAN,Support Bracket,41
+MANHATTAN,On Structure,3
+QUEENS,In Post Base,13
+QUEENS,Ver Mesage Sign RTPI,20
+UNKNOWN,Conduit,3
+MANHATTAN,In Post Base,3
+BRONX,Cable,42
+MANHATTAN,Warning Signal Lamp,6
+MANHATTAN,Street Light Feed,35
+MANHATTAN,Door,9
+BROOKLYN,Door,12
+BRONX,Wireless Antenna,1
+STATEN ISLAND,Box Cover,1
+BROOKLYN,In Conduit,6
+STATEN ISLAND,Speed Board Sign,1
+MANHATTAN,Warning Signal,1
+BROOKLYN,Door Lock,42
+BROOKLYN,Conflict Monitor,1
+MANHATTAN,Conflict Monitor,1
+UNKNOWN,CMU Communication,2
+UNKNOWN,Veh Sgnl Mult Lamps,2
+QUEENS,Sign,1
+BROOKLYN,Post,189
+QUEENS,Veh Signal Head,619
+MANHATTAN,Veh Signal Visor,56
+QUEENS,Enclosure Cap,8
+QUEENS,Warning Signal Lamp,16
+MANHATTAN,Enclosure Cap,19
+BRONX,Flashing Hazard,2
+BRONX,Mast Arm,5
+UNKNOWN,Post,6
+STATEN ISLAND,Cable,6
+BROOKLYN,EZ PASS READER,1
+BRONX,Warning Buzzer,1
+BROOKLYN,In Post Base,1
+QUEENS,Controller Flasher,2
+BRONX,Blank Out Matrix Sgn,2
+MANHATTAN,Pedestrian Signal,885
+QUEENS,LED Lense,224
+QUEENS,Ped Lamp,122
+STATEN ISLAND,Veh Signal Visor,16
+BROOKLYN,Speed Board Sign,6
+STATEN ISLAND,APS,134
+QUEENS,Push Button,12
+UNKNOWN,LED Pedestrian Unit,6
+QUEENS,Sidewalk Pull Box Co,1
+BRONX,Junction Box,6
+UNKNOWN,Ver Mesage Sign RTPI,1
+BRONX,Foundation,4
+BROOKLYN,Ped Lens,1
+QUEENS,Conflict Monitor,1
+STATEN ISLAND,Foundation,1
+MANHATTAN,Junction Box,1
+BROOKLYN,Box Cover,1
+QUEENS,Controller,5716
+MANHATTAN,Controller,3859
+BROOKLYN,Veh Signal Head,494
+BRONX,Post,122
+QUEENS,Box Cover,10
+BROOKLYN,Underground,59
+MANHATTAN,Push Button,13
+BRONX,Street Light Feed,21
+BROOKLYN,Reflector/Louvre,1
+QUEENS,Door,7
+BRONX,Ped Lens,3
+MANHATTAN,Bike Signal,102
+QUEENS,Fixture(S),6
+BRONX,Veh Signal Sec Door,6
+BRONX,Door Lock,24
+MANHATTAN,Temporary,6
+MANHATTAN,Veh Signal Lens,111
+BROOKLYN,Foundation,5
+BROOKLYN,Warning Buzzer,1
+UNKNOWN,Ped Multiple Lamps,1
+UNKNOWN,Junction Box,1
+BROOKLYN,Pedestrian Sign,5
+BRONX,Temporary,1
+MANHATTAN,Reflector/Louvre,1
+MANHATTAN,Time Switch,84
+QUEENS,Blank Out Matrix Sgn,54
+BRONX,Veh Signal Head,102
+QUEENS,Ped Multiple Lamps,156
+STATEN ISLAND,Pedestrian Signal,162
+STATEN ISLAND,Vehicle Signal,57
+QUEENS,Detector Sensor,1
+MANHATTAN,Warning Buzzer,1
+BROOKLYN,Ver Mesage Sign RTPI,38
+BRONX,Vehicle Signal,139
+MANHATTAN,Dead End Signal,2
+BRONX,Veh Signal Lens,56
+STATEN ISLAND,Fixture(S),1
+QUEENS,On Messenger,8
+MANHATTAN,Mast Arm,3
+STATEN ISLAND,Junction Box,15
+STATEN ISLAND,Ped Multiple Lamps,7
+QUEENS,Flashing Hazard,11
+STATEN ISLAND,Controller Cabinet,7
+BRONX,Controller Flasher,6
+QUEENS,Ped Visor,2
+BROOKLYN,Ped Lamp,541
+BROOKLYN,Veh Signal Lamp,1834
+BRONX,APS,354
+QUEENS,Veh Signal Visor,181
+QUEENS,Support Bracket,127
+BRONX,Ped Flasher,18
+STATEN ISLAND,Post,32
+QUEENS,Ped Lens,1
+QUEENS,Reflector/Louvre,10
+UNKNOWN,Pedestrian Signal,18
+BRONX,Enclosure Cap,10
+STATEN ISLAND,Sign,2
+MANHATTAN,Veh Signal Sec Door,1
+BRONX,Telco Connection Blk,1
+BRONX,Sidewalk Pull Box Co,2
+QUEENS,Conduit,13
+BRONX,Detector Sensor,2
+STATEN ISLAND,On Messenger,1
+UNKNOWN,Ped Flasher,1
+MANHATTAN,Red Lt Camera Feed,1
+BROOKLYN,Enclosure Cap,1
+QUEENS,Controller Cabinet,131
+QUEENS,LED Pedestrian Unit,337
+MANHATTAN,LED Lense,80
+MANHATTAN,Pedestrian Sign,4
+MANHATTAN,Foundation,15
+BROOKLYN,Ped Visor,7
+BROOKLYN,Weather Head,1
+MANHATTAN,CMU Communication,12
+STATEN ISLAND,Push Button,5
+BRONX,Dust Cover,14
+BROOKLYN,Controller Flasher,1
+BRONX,Dead End Sign,1
+BROOKLYN,On Structure,1
+MANHATTAN,Box Cover,3
+BRONX,In Conduit,2
+STATEN ISLAND,In Conduit,1
+MANHATTAN,Ped Lamp,189
+BRONX,Support Bracket,38
+BRONX,On Messenger,34
+QUEENS,APS,498
+MANHATTAN,Veh Signal Head,148
+MANHATTAN,LED Pedestrian Unit,254
+BROOKLYN,Push Button,16
+QUEENS,Speed Board Sign,32
+STATEN ISLAND,Reflector/Louvre,1
+QUEENS,Cable,74
+UNKNOWN,Base Door,1
+MANHATTAN,Ped Lens,24
+BROOKLYN,Street Light Feed,109
+BROOKLYN,Mast Arm,10
+BRONX,Ped Lamp,26
+UNKNOWN,Time Switch,2
+QUEENS,BBS Failure,2
+BRONX,Box Cover,4
+BRONX,Bike Signal,266
+BROOKLYN,Condulet Cover,1
+STATEN ISLAND,Ver Mesage Sign RTPI,5
+MANHATTAN,On Messenger,7
+BROOKLYN,CMU Communication,1
+BRONX,Door,3
+STATEN ISLAND,Telco Connection Blk,1
+STATEN ISLAND,Controller,1347
+MANHATTAN,Post,86
+MANHATTAN,APS,473
+BROOKLYN,LED Pedestrian Unit,181
+STATEN ISLAND,Veh Signal Lamp,184
+QUEENS,Temporary,16
+BRONX,Veh Signal Visor,58
+BRONX,Time Switch,34
+BRONX,Reflector/Louvre,1
+BRONX,Warning Signal,7
+MANHATTAN,Ped Visor,3
+BRONX,Warning Signal Lamp,2
+BROOKLYN,Warning Signal Lamp,10
+BRONX,Speed Board Sign,2
+BROOKLYN,Flashing Hazard,4
+BRONX,Sway Bar,1
+STATEN ISLAND,Door,1
+UNKNOWN,Reflector/Louvre,2
+BRONX,Conduit,1
+BROOKLYN,Lane Control Signal,1
+MANHATTAN,Base Door,178
+BRONX,Pedestrian Signal,550
+BRONX,LED Lense,103
+QUEENS,Warning Buzzer,2
+QUEENS,Pedestrian Signal,1153
+BRONX,Veh Signal Lamp,263
+QUEENS,Bike Signal,254
+UNKNOWN,APS,4
+QUEENS,Ped Flasher,22
+QUEENS,Mast Arm,18
+BROOKLYN,Traffic Camera,7
+STATEN ISLAND,Ped Lamp,5
+QUEENS,Hangers,9
+UNKNOWN,Veh Signal Visor,2
+BROOKLYN,Veh Signal Sec Door,3
+BROOKLYN,On Messenger,5
+BRONX,Sign,2
+MANHATTAN,Veh Signal Lamp,546
+BROOKLYN,APS,711
+BROOKLYN,Cable,124
+QUEENS,Wireless,118
+BRONX,Veh Sgnl Mult Lamps,63
+STATEN ISLAND,Street Light Feed,4
+BRONX,Ver Mesage Sign RTPI,10
+QUEENS,Door Lock,29
+BROOKLYN,Fixture(S),10
+STATEN ISLAND,Underground,9
+STATEN ISLAND,CMU Communication,11
+STATEN ISLAND,Ped Flasher,1
+BRONX,Controller,3214
+BROOKLYN,Base Door,105
+QUEENS,Veh Sgnl Mult Lamps,188
+STATEN ISLAND,Veh Sgnl Mult Lamps,42
+QUEENS,Vehicle Signal,374
+BROOKLYN,Support Bracket,33
+BROOKLYN,Bike Signal,172
+UNKNOWN,LED Lense,8
+BRONX,Underground,69
+UNKNOWN,Controller,166
+STATEN ISLAND,Support Bracket,4
+UNKNOWN,Veh Signal Lamp,19
+QUEENS,Veh Signal Lens,34
+BROOKLYN,Warning Signal,1
+BRONX,CMU Communication,5
+MANHATTAN,Door Lock,15
+STATEN ISLAND,Dust Cover,2

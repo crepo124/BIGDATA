@@ -17,7 +17,7 @@ Identificar dónde se concentraron los siniestros con peatones y las quejas sobr
 
 - `docs/`: rúbrica y asignación del proyecto.
 - `notebooks/Proyecto_Final_BigData.ipynb`: notebook principal de Databricks, ampliable por fases.
-- `exports/`: resultados agregados para Tableau; no versionar datos generados.
+- `exports/`: cuatro resultados agregados finales para Tableau.
 - `tableau/`: materiales del dashboard.
 - `presentation/`: materiales de la presentación final.
 
@@ -56,6 +56,33 @@ La ejecución se verificó en Databricks Free Edition: conectividad SODA y Unity
 - Se documentaron nulos de distrito, ZIP y coordenadas, incluidos 1,915 crashes con coordenadas `(0,0)`.
 - La integración se limita a comparaciones agregadas por distrito; no hay unión fila a fila entre crashes y 311.
 
-## Fases 4–6 — implementadas, pendientes de ejecución real
+## Fases 4–6 — ejecutadas y validadas en Databricks
 
-El notebook incorpora secciones autónomas para limpieza, datamart, exportación y validación. Crean tablas Delta `clean` y cuatro tablas `datamart`, conservan `UNKNOWN` para conciliación, generan cuatro exportaciones CSV agregadas en un volumen Unity Catalog y diferencian validaciones críticas de advertencias de calidad. Estas secciones no han sido ejecutadas todavía en Databricks.
+Las fases de limpieza, datamart, exportación y validación superaron las validaciones críticas. El flujo preserva los 85,559 siniestros originales en `stage`, selecciona 8,888 siniestros peatonales y suma 9,253 peatones afectados. Se procesaron 47,998 quejas de señalización; 47,731 corresponden a los cinco distritos válidos usados en la comparación distrital.
+
+Se conservaron `UNKNOWN` y las filas con advertencias para conciliación y trazabilidad. La ejecución mostró advertencias de calidad sobre métricas nulas o negativas e inconsistencias entre peatones y personas; no se eliminaron ni corrigieron automáticamente esos registros.
+
+## Fase 7 — dashboard Tableau integrado
+
+`tableau/Movilidad_Peatonal_NYC_2025.twbx` contiene el dashboard con las cuatro visualizaciones requeridas. El paquete ZIP es íntegro e incluye un archivo `.twb` y cuatro extractos `.hyper` empaquetados. La definición del libro contiene referencias a `Descriptor` y a filtros; la interacción del filtro debe verificarse manualmente en Tableau antes de la entrega.
+
+Los cuatro CSV agregados finales son:
+
+- `exports/pedestrian_crashes_monthly_2025.csv`
+- `exports/pedestrians_affected_by_borough_2025.csv`
+- `exports/traffic_signal_complaints_2025.csv`
+- `exports/borough_comparison_2025.csv`
+
+## Reproducción y limitaciones
+
+1. En Databricks, ejecute las fases del notebook en orden: ingesta (solo si se necesita reconstruir `stage`), exploración, limpieza, datamart/exportación y validación.
+2. Confirme que las validaciones críticas terminan correctamente antes de usar las exportaciones.
+3. Abra el archivo `.twbx` en Tableau y valide manualmente filtros, etiquetas, fuentes y comportamiento del dashboard.
+
+El análisis es descriptivo: una concentración simultánea de siniestros y quejas no demuestra causalidad. Las coordenadas inválidas se tratan como ausencia para fines analíticos, sin eliminar filas, y `UNKNOWN` se conserva para conciliar totales.
+
+## Pendientes finales
+
+- Presentación del compañero.
+- Verificaciones manuales del dashboard y de los materiales de entrega.
+- Entrega final.

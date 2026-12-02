@@ -28,3 +28,9 @@ datasets/
 *.orc
 exports/*
 !exports/.gitkeep
+!exports/borough_comparison_2025.csv
+!exports/pedestrian_crashes_monthly_2025.csv
+!exports/pedestrians_affected_by_borough_2025.csv
+!exports/traffic_signal_complaints_2025.csv
+
+/AGENTS.md
