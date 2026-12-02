@@ -71,10 +71,12 @@ Los nombres de catálogo, esquemas, volúmenes y tablas deberán ser propios del
 - `stage.service_requests_traffic_signal_2025_raw`: 47,998 registros en 5 páginas JSON; conteos de API, descarga, validación y Delta coincidentes.
 - Total validado: 133,557 registros y 14 páginas JSON.
 
-## Fase 3 — pendiente
+## Fase 3 — implementada, pendiente de ejecución y validación
 
-- Realizar exploración y perfilamiento de dimensiones, tipos, nulos, duplicados, inconsistencias, valores atípicos, cobertura temporal y claves de integración.
-- Definir reglas de limpieza únicamente después de documentar los resultados de exploración.
+- El notebook principal contiene una sección autónoma y de solo lectura para explorar las tablas Delta existentes en `stage`, sin repetir ingesta, escribir tablas ni aplicar limpieza.
+- Incluye dimensiones, esquemas y tipos; cantidades y porcentajes de nulos/vacíos; claves nulas, claves duplicadas y filas totalmente duplicadas por separado; cobertura temporal con `TRY_CAST`; distribuciones limitadas por distrito y categorías; diagnóstico de coordenadas y valores atípicos.
+- Distingue siniestros con peatones del total de peatones afectados y conserva la integración como comparación agregada por `borough`, sin uniones fila a fila.
+- Los resultados no se han ejecutado ni validado todavía en Databricks; no deben declararse hallazgos hasta hacerlo. Las reglas de limpieza se definirán únicamente después de documentar los resultados de exploración.
 
 ## Restricciones
 

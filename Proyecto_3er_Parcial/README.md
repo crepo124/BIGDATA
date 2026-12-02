@@ -48,6 +48,13 @@ La ejecución se verificó en Databricks Free Edition: conectividad SODA y Unity
 | `service_requests_traffic_signal_2025_raw` | 5 | 47,998 |
 | **Total** | **14** | **133,557** |
 
-## Siguiente fase
+## Fase 3 — exploración y perfilamiento
 
-La **fase 3: exploración y perfilamiento** está pendiente. Se revisarán dimensiones, tipos, nulos, duplicados, inconsistencias, valores atípicos, cobertura temporal y claves de integración antes de definir reglas de limpieza.
+### Implementado, pendiente de ejecución y validación
+
+- El notebook incluye una sección autónoma de solo lectura sobre las tablas Delta de `stage`; puede ejecutarse después de reiniciar el cómputo sin repetir la ingesta.
+- Perfila dimensiones, esquema, tipos, nulos y vacíos con cantidades y porcentajes, claves nulas, claves duplicadas y filas completamente duplicadas por separado.
+- Diagnostica cobertura temporal con `TRY_CAST`, distribuciones mensuales y distritales limitadas, categorías relevantes, coordenadas y valores numéricos atípicos sin limpiar ni excluir registros.
+- Distingue los siniestros con peatones de los peatones afectados y documenta que la integración posterior será una comparación de agregados por `borough`, no una unión fila a fila.
+
+Los resultados y hallazgos de esta fase permanecen pendientes de ejecución y validación en Databricks. Las reglas de limpieza se definirán únicamente después de revisar esa evidencia.
