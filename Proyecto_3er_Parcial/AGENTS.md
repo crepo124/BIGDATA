@@ -52,6 +52,23 @@ Los nombres de catálogo, esquemas, volúmenes y tablas deberán ser propios del
 7. Tableau: crear las cuatro visualizaciones y el dashboard interactivo.
 8. Presentación: explicar problema, fuentes, arquitectura, metodología, hallazgos, conclusiones y limitaciones.
 
+## Decisiones técnicas — Fase 2 (implementación)
+
+- El único notebook principal es `notebooks/Proyecto_Final_BigData.ipynb`; las fases posteriores se agregarán ahí.
+- Las fuentes se consultan desde Databricks mediante los endpoints SODA oficiales JSON: `h9gi-nx95` (NYPD Crashes) y `erm2-nwe9` (NYC 311).
+- El alcance de ingesta usa el intervalo `[2025-01-01T00:00:00, 2026-01-01T00:00:00)`. Stage conserva todos los crashes de 2025 y las solicitudes 311 de 2025 con `complaint_type = 'Traffic Signal Condition'`.
+- Stage conserva todas las columnas declaradas por los metadatos oficiales y agrega únicamente metadatos técnicos de extracción. Los JSON de respuesta se almacenan en un volumen administrado de Unity Catalog por `ingestion_run_id`.
+- Las fuentes SODA son públicas y la ejecución ocurre dentro de Databricks; no se usan `.env`, `.env.example`, tokens ni credenciales en el notebook.
+- Los identificadores oficiales `collision_id` y `unique_key` son texto; la paginación usa orden ascendente y cursor textual, con timeout y reintentos limitados para errores transitorios.
+- Tras descargar, se leen exclusivamente los JSON del `ingestion_run_id` actual. Antes de publicar se validan conteos dinámicos de API, claves no nulas y únicas, cobertura temporal y la categoría fuente de 311.
+- Solo después de validar se reemplaza por `overwrite` la tabla Delta completa de cada fuente. Si falla una validación, la tabla Delta anterior y todos los JSON históricos se conservan.
+- El criterio de peatones (`number_of_pedestrians_injured > 0 OR number_of_pedestrians_killed > 0`) identifica siniestros con peatones lesionados o fallecidos. Se documenta en fase 2, pero no se aplica hasta `clean`.
+
+## Fase 2 — validación real pendiente
+
+- La implementación aún no ha sido ejecutada en un workspace Databricks: conectividad, permisos de Unity Catalog, columnas publicadas en tiempo de ejecución y conteos no están validados como resultados reales.
+- Databricks Free Edition restringe la conectividad saliente. Si bloquea `data.cityofnewyork.us`, la ingesta debe detenerse; no se permite descargar fuentes localmente ni cargarlas como alternativa. Se requerirá un workspace con salida autorizada.
+
 ## Restricciones
 
 - Limitar todo cambio del proyecto a `Proyecto_3er_Parcial`.
