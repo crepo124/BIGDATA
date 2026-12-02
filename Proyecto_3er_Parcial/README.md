@@ -48,13 +48,14 @@ La ejecución se verificó en Databricks Free Edition: conectividad SODA y Unity
 | `service_requests_traffic_signal_2025_raw` | 5 | 47,998 |
 | **Total** | **14** | **133,557** |
 
-## Fase 3 — exploración y perfilamiento
+## Fase 3 — exploración y perfilamiento validada
 
-### Implementado, pendiente de ejecución y validación
+- `crashes_2025_raw`: 85,559 filas y 33 columnas; `service_requests_traffic_signal_2025_raw`: 47,998 filas y 52 columnas.
+- Ambas fuentes tienen cero claves nulas, duplicados, fechas inválidas o registros fuera de 2025.
+- Se identificaron 8,888 siniestros con peatones y 9,253 peatones afectados.
+- Se documentaron nulos de distrito, ZIP y coordenadas, incluidos 1,915 crashes con coordenadas `(0,0)`.
+- La integración se limita a comparaciones agregadas por distrito; no hay unión fila a fila entre crashes y 311.
 
-- El notebook incluye una sección autónoma de solo lectura sobre las tablas Delta de `stage`; puede ejecutarse después de reiniciar el cómputo sin repetir la ingesta.
-- Perfila dimensiones, esquema, tipos, nulos y vacíos con cantidades y porcentajes, claves nulas, claves duplicadas y filas completamente duplicadas por separado.
-- Diagnostica cobertura temporal con `TRY_CAST`, distribuciones mensuales y distritales limitadas, categorías relevantes, coordenadas y valores numéricos atípicos sin limpiar ni excluir registros.
-- Distingue los siniestros con peatones de los peatones afectados y documenta que la integración posterior será una comparación de agregados por `borough`, no una unión fila a fila.
+## Fases 4–6 — implementadas, pendientes de ejecución real
 
-Los resultados y hallazgos de esta fase permanecen pendientes de ejecución y validación en Databricks. Las reglas de limpieza se definirán únicamente después de revisar esa evidencia.
+El notebook incorpora secciones autónomas para limpieza, datamart, exportación y validación. Crean tablas Delta `clean` y cuatro tablas `datamart`, conservan `UNKNOWN` para conciliación, generan cuatro exportaciones CSV agregadas en un volumen Unity Catalog y diferencian validaciones críticas de advertencias de calidad. Estas secciones no han sido ejecutadas todavía en Databricks.

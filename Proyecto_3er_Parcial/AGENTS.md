@@ -71,12 +71,20 @@ Los nombres de catálogo, esquemas, volúmenes y tablas deberán ser propios del
 - `stage.service_requests_traffic_signal_2025_raw`: 47,998 registros en 5 páginas JSON; conteos de API, descarga, validación y Delta coincidentes.
 - Total validado: 133,557 registros y 14 páginas JSON.
 
-## Fase 3 — implementada, pendiente de ejecución y validación
+## Fase 3 — completada y validada en Databricks Free Edition
 
-- El notebook principal contiene una sección autónoma y de solo lectura para explorar las tablas Delta existentes en `stage`, sin repetir ingesta, escribir tablas ni aplicar limpieza.
-- Incluye dimensiones, esquemas y tipos; cantidades y porcentajes de nulos/vacíos; claves nulas, claves duplicadas y filas totalmente duplicadas por separado; cobertura temporal con `TRY_CAST`; distribuciones limitadas por distrito y categorías; diagnóstico de coordenadas y valores atípicos.
-- Distingue siniestros con peatones del total de peatones afectados y conserva la integración como comparación agregada por `borough`, sin uniones fila a fila.
-- Los resultados no se han ejecutado ni validado todavía en Databricks; no deben declararse hallazgos hasta hacerlo. Las reglas de limpieza se definirán únicamente después de documentar los resultados de exploración.
+- `stage.crashes_2025_raw`: 85,559 filas y 33 columnas; `stage.service_requests_traffic_signal_2025_raw`: 47,998 filas y 52 columnas.
+- Ambas fuentes tienen cero claves nulas, duplicados, fechas inválidas o registros fuera de 2025.
+- Se identificaron 8,888 siniestros con peatones y 9,253 peatones afectados.
+- Crashes: 7,100 `borough` nulos, 16,916 ZIP nulos, 726 coordenadas nulas y 1,915 coordenadas `(0,0)`. 311: 267 `borough = Unspecified`, 3,083 ZIP nulos y 3,081 coordenadas nulas.
+- Las ocho métricas de personas, peatones, ciclistas y conductores revisadas no tienen nulos ni negativos. La integración se conserva como comparación agregada por distrito, sin uniones fila a fila.
+
+## Fases 4–6 — implementadas, pendientes de ejecución real
+
+- El notebook contiene secciones autónomas para limpieza, transformación e integración agregada; crean tablas Delta en `clean` tras validaciones críticas previas a `overwrite`.
+- Normalizan distrito a los cinco valores permitidos o `UNKNOWN`, normalizan descriptores 311 vacíos a `UNKNOWN`, invalidan coordenadas incorrectas sin eliminar filas y conservan extremos válidos.
+- El datamart crea cuatro tablas para Tableau: siniestros peatonales mensuales, peatones afectados por distrito, quejas por distrito y descriptor, y comparación de los cinco distritos. Exporta exactamente cuatro salidas CSV agregadas en un volumen Unity Catalog.
+- La fase 6 concilia `stage`, `clean`, `datamart` y exportaciones, distinguiendo fallas críticas de advertencias de calidad. No debe declararse que estas fases produjeron resultados hasta ejecutarlas en Databricks.
 
 ## Restricciones
 
