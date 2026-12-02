@@ -1,0 +1,36 @@
+# Documentación fuente proporcionada para el proyecto.
+docs/asignacion.xlsx
+docs/rubrica.pdf
+
+# Credenciales, secretos y configuraciones locales.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.token
+credentials.json
+secrets.*
+databricks.yml
+.databrickscfg
+
+# Datasets y resultados generados localmente.
+data/
+datasets/
+*.csv
+*.parquet
+*.jsonl
+*.ndjson
+*.avro
+*.orc
+exports/*
+!exports/.gitkeep
+!exports/borough_comparison_2025.csv
+!exports/pedestrian_crashes_monthly_2025.csv
+!exports/pedestrians_affected_by_borough_2025.csv
+!exports/traffic_signal_complaints_2025.csv
+
+/AGENTS.md
