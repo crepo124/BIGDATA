@@ -38,6 +38,16 @@ El procesamiento seguirá la arquitectura **stage → clean → datamart** en Da
 
 El criterio de peatones queda documentado para una fase posterior de `clean`: siniestros con al menos una persona peatona lesionada o fallecida (`number_of_pedestrians_injured > 0 OR number_of_pedestrians_killed > 0`). No se aplica aún en stage.
 
-### Aún no validado en Databricks
+### Resultados reales verificados — fase 2 completada
 
-El notebook no se ha ejecutado contra un workspace, por lo que no se declaran conteos, permisos ni conectividad como validados. Databricks Free Edition puede bloquear la salida hacia `data.cityofnewyork.us`; si ocurre, la ejecución se detiene sin descargar datos y se requiere un workspace con acceso saliente autorizado. No se debe sustituir esta ingesta con descargas locales ni con credenciales o tokens no necesarios.
+La ejecución se verificó en Databricks Free Edition: conectividad SODA y Unity Catalog correctos; conteos de API, descarga, validación y tablas Delta coincidentes.
+
+| Tabla stage | Páginas JSON | Registros |
+|---|---:|---:|
+| `crashes_2025_raw` | 9 | 85,559 |
+| `service_requests_traffic_signal_2025_raw` | 5 | 47,998 |
+| **Total** | **14** | **133,557** |
+
+## Siguiente fase
+
+La **fase 3: exploración y perfilamiento** está pendiente. Se revisarán dimensiones, tipos, nulos, duplicados, inconsistencias, valores atípicos, cobertura temporal y claves de integración antes de definir reglas de limpieza.

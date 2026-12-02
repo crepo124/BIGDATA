@@ -64,10 +64,17 @@ Los nombres de catálogo, esquemas, volúmenes y tablas deberán ser propios del
 - Solo después de validar se reemplaza por `overwrite` la tabla Delta completa de cada fuente. Si falla una validación, la tabla Delta anterior y todos los JSON históricos se conservan.
 - El criterio de peatones (`number_of_pedestrians_injured > 0 OR number_of_pedestrians_killed > 0`) identifica siniestros con peatones lesionados o fallecidos. Se documenta en fase 2, pero no se aplica hasta `clean`.
 
-## Fase 2 — validación real pendiente
+## Fase 2 — completada y validada en Databricks Free Edition
 
-- La implementación aún no ha sido ejecutada en un workspace Databricks: conectividad, permisos de Unity Catalog, columnas publicadas en tiempo de ejecución y conteos no están validados como resultados reales.
-- Databricks Free Edition restringe la conectividad saliente. Si bloquea `data.cityofnewyork.us`, la ingesta debe detenerse; no se permite descargar fuentes localmente ni cargarlas como alternativa. Se requerirá un workspace con salida autorizada.
+- Conectividad SODA y Unity Catalog verificadas correctamente.
+- `stage.crashes_2025_raw`: 85,559 registros en 9 páginas JSON; conteos de API, descarga, validación y Delta coincidentes.
+- `stage.service_requests_traffic_signal_2025_raw`: 47,998 registros en 5 páginas JSON; conteos de API, descarga, validación y Delta coincidentes.
+- Total validado: 133,557 registros y 14 páginas JSON.
+
+## Fase 3 — pendiente
+
+- Realizar exploración y perfilamiento de dimensiones, tipos, nulos, duplicados, inconsistencias, valores atípicos, cobertura temporal y claves de integración.
+- Definir reglas de limpieza únicamente después de documentar los resultados de exploración.
 
 ## Restricciones
 
